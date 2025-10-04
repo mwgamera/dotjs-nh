@@ -1,5 +1,6 @@
 #!/usr/bin/dh-exec
-webext/* usr/share/webext/dotjs-nh/
+webext3/* usr/share/chromium/extensions/dotjs-nh
+webext/* usr/share/mozilla/extensions/{ec8030f7-c20a-464f-9b0e-13a3a9e97384}/d78ee96f-b247-4455-a836-6829d110606c@mwgamera.name/
 msghost/dotjs.py usr/lib/webext-dotjs-nh/
 msghost/manifest/chromium.json => etc/chromium/native-messaging-hosts/klg.dotjs_nh.json
 msghost/manifest/firefox.json => usr/lib/mozilla/native-messaging-hosts/klg.dotjs_nh.json

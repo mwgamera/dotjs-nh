@@ -8,7 +8,7 @@ Standards-Version: 4.3.0
 Package: webext-dotjs-nh
 Architecture: all
 Depends: python3, ${misc:Depends}
-Enhances: firefox, firefox-esr, chromium
+Enhances: firefox, firefox-esr, chromium (>= 135)
 Description: Simple web extension for injecting scripts
  Dotjs-NH is a simple web extension for Chromium and Firefox that
  injects custom scripts and style sheets into the pages directly from

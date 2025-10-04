@@ -1,3 +1,9 @@
+dotjs-nh (1) unstable; urgency=medium
+
+  * Update for Manifest V3.
+
+ -- klg <mwgamera@gmail.com>  Sat, 04 Oct 2025 15:13:40 +0200
+
 dotjs-nh (0) unstable; urgency=medium
 
   * Initial release.
