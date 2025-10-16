@@ -9,7 +9,7 @@ chrome.webNavigation.onCommitted.addListener(details => {
   queue.push(msg => {
     if (msg[1]) msg[1].forEach(css =>
       chrome.scripting.insertCSS({
-        css, origin: "USER",
+        css,
         target: {
           tabId: details.tabId,
           frameIds: [details.frameId]
